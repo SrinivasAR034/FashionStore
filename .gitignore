@@ -1,0 +1,43 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Bundled Tools
+apache-maven-3.9.6/
+jdk-17.0.2/
+
+# Workspace & AI
+.gemini/
+.tempmediaStorage/
+*webp
+*mp4
+*png
+*jpg
+*jpeg
+
+# IDEs and Editors
+.idea/
+*.iml
+*.iws
+.settings/
+.project
+.classpath
+.factorypath
+bin/
+.vscode/
+.history/
+*.log
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+.DS_Store
